@@ -1,1 +1,1 @@
-Welcome to the AIGCNews wiki!
+Welcome to the AI Shortcuts
